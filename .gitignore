@@ -1,0 +1,56 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+dist-electron/
+release/
+out/
+target/
+*.tsbuildinfo
+
+# Offline ASR model weights & runtime binaries (NEVER commit)
+*.tzf
+*.tzf.gz
+*.onnx
+*.onnx.gz
+*.tpar
+*.tpar.gz
+*.bin
+*.bin.gz
+*.pt
+*.pth
+*.safetensors
+*.gguf
+public/wasm/*.wasm
+models/
+data/
+user-data/
+resources/bin/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Audio & video test/user files (NEVER commit)
+*.mp3
+*.m4a
+*.wav
+*.flac
+*.ogg
+*.opus
+*.aac
+*.amr
+*.wma
+*.mp4
+*.webm
+*.mov
+*.mkv
+*.avi
+
+# Secrets, local configs & logs
+.env
+.env.*
+*.local
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
